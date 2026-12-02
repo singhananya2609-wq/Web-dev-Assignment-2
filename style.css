@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    font-size: 14px;
+    text-align: center;
+}
+h1 {
+    background-color: #084eae;
+    color: white;
+    font-size: 28px;
+    margin: 0;
+    padding: 18px 0 10px;
+}
+nav {
+    background-color: #084eae;
+    padding: 0 0 12px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+h2 {
+    font-size: 22px;
+    margin: 25px 0 20px;
+}
+h3 {
+    font-size: 17px;
+    margin: 10px 0;
+}
+#about {
+    padding: 1px 20px 25px;
+}
+#about img {
+    display: block;
+    width: 305px;
+    height: 305px;
+    max-width: 90%;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto 15px;
+}
+#about p {
+    font-size: 13px;
+    margin: 15px 0 25px;
+}
+hr {
+    border: none;
+    border-top: 2px solid #bdbdbd;
+    margin: 0;
+}
+#skills {
+    padding: 20px 15px;
+}
+table {
+    width: 49%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: transparent;
+    font-size: 13px;
+}
+th,
+td {
+    border: 2px solid #1760cf;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #084eae;
+    color: white;
+    font-weight: bold;
+}
+td {
+    height: 36px;
+}
+#projects {
+    padding: 15px 20px 25px;
+}
+#projects h3 {
+    margin-top: 12px;
+}
+#projects p {
+    font-size: 13px;
+}
+#projects h3,
+#projects p {
+    margin-bottom: 12px;
+}
+#projects h3 {
+    margin-top: 0;
+}
+#projects h3,
+#projects p {
+    text-align: center;
+}
+#projects h3 {
+    padding-top: 5px;
+}
+#projects h3,
+#projects p {
+    max-width: 100%;
+}
+#projects h3 {
+    font-size: 17px;
+}
+#projects h3:first-of-type {
+    margin-top: 15px;
+}
+#projects h3,
+#projects p {
+    position: relative;
+}
+#projects h3:first-of-type,
+#projects h3:nth-of-type(2) {
+    margin-left: auto;
+    margin-right: auto;
+}
+#projects h3:first-of-type {
+    background: white;
+    width: 51%;
+    padding: 25px 10px 0;
+    border: 2px solid #e0e0e0;
+    border-bottom: none;
+    border-radius: 7px 7px 0 0;
+    margin-bottom: 0;
+}
+#projects p:nth-of-type(1) {
+    background: white;
+    width: 51%;
+    margin: 0 auto 8px;
+    padding: 10px 10px 25px;
+    border: 2px solid #e0e0e0;
+    border-top: none;
+    border-radius: 0 0 7px 7px;
+}
+
+/* Second Project Card */
+#projects h3:nth-of-type(2) {
+    background: white;
+    width: 51%;
+    padding: 25px 10px 0;
+    border: 2px solid #e0e0e0;
+    border-bottom: none;
+    border-radius: 7px 7px 0 0;
+    margin-bottom: 0;
+}
+
+#projects p:nth-of-type(2) {
+    background: white;
+    width: 51%;
+    margin: 0 auto 0;
+    padding: 10px 10px 25px;
+    border: 2px solid #e0e0e0;
+    border-top: none;
+    border-radius: 0 0 7px 7px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 20px 15px 15px;
+}
+
+#contact form {
+    width: 49%;
+    margin: 0 auto;
+}
+
+#contact form div {
+    display: flex;
+    align-items: center;
+    border: 2px solid #1760cf;
+    margin-bottom: -2px;
+    min-height: 43px;
+}
+
+#contact label {
+    width: 30%;
+    padding: 10px;
+    border-right: 2px solid #1760cf;
+    font-size: 13px;
+}
+
+#contact input,
+#contact textarea {
+    width: 58%;
+    margin: 5px auto;
+    padding: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    border: 1px solid #888;
+    background-color: white;
+}
+
+#contact textarea {
+    resize: both;
+}
+
+/* Send Button */
+#contact button {
+    background-color: #084eae;
+    color: white;
+    border: none;
+    padding: 8px 30px;
+    width: 34%;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px auto;
+}
+
+#contact button:hover {
+    background-color: #063b84;
+}
+
+/* Back to Top */
+.back-to-top {
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    background-color: #084eae;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.back-to-top:hover {
+    background-color: #063b84;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table,
+    #contact form {
+        width: 95%;
+    }
+
+    #projects h3:first-of-type,
+    #projects h3:nth-of-type(2),
+    #projects p:nth-of-type(1),
+    #projects p:nth-of-type(2) {
+        width: 95%;
+    }
+
+    #about img {
+        width: 250px;
+        height: 250px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    #contact label {
+        width: 35%;
+    }
+
+    #contact input,
+    #contact textarea {
+        width: 60%;
+    }
+}
